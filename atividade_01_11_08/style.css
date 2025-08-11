@@ -1,0 +1,58 @@
+.nav{
+    margin-left: 25px;
+}
+#cabecalho{
+    display: flex;
+    padding: 10px;
+    padding-right: 30px;    
+    background-color: black;
+    color: white;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+}
+#logar{
+    margin-left: auto;
+}
+#cadastra-se{
+    margin-left: 615px;
+}
+#secao_1 img{
+    width: 100%;
+    height: 100%;
+}
+#text-aprensentacao p,h2,h1,h3{
+    color: white;
+    position: relative;
+    margin-top: -40%;
+    margin-left: 5% ;
+}
+#secao_2{
+    margin-top: 20%;
+    padding-top: 45px;
+    padding-left: 35px;
+    padding-right: 35px;
+    padding-bottom: 35px;
+    background-color: black;
+}
+.w-100{
+    border-radius: 10px;
+}
+#secao_3{
+    padding: 30px;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.card{
+    border-radius: 5px;
+    margin: 20px;
+    border-color: black;
+    box-shadow: 5px 5px 5px 5px;
+}
+.embed-responsive{
+    margin-top: 50px;
+    border-radius: 15px;
+    width: 95%;
+    height: auto;
+}
